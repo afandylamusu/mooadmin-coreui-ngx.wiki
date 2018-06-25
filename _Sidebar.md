@@ -1,3 +1,3 @@
 * [Home](Home)
 * [Views](Views)
-  * [Form View](Views#form)
+  * [Form View](Views#form-view)
