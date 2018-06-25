@@ -4,7 +4,7 @@
 ## Form View
 
 ```html
-<moo-vform>
+<moo-vform model="Models.Student">
     <moo-field name="Email" edit-widget="bootstrap.email" help="We'll never share your email with anyone else." />
     <moo-field name="Password" edit-widget="bootstrap.password" />
     <moo-field name="Check1" edit-widget="bootstrap.checkbox" />
@@ -13,7 +13,7 @@
 </moo-vform>
 ```
 
-> Will render as
+Render Result
 
 ```html
 <form>
@@ -35,7 +35,7 @@
 ```
 
 
-### Field Components
+## Field Components
 
 #### Textbox : Text | Numeric | Autocomplete
 
@@ -44,7 +44,6 @@
 #### Checkbox
 
 #### Radio
-
 
 ### Validation
 
@@ -58,11 +57,24 @@
 ## List View
 
 ```html
-<moo-vlist>
-    <moo-field name="Email"  />
-    <moo-field name="FirstName" />
-    <moo-field name="LastName" />
+<moo-vlist model="Models.Student">
+  <moo-item-template>
+    <div class="card" style="width: 18rem;">
+      <img class="card-img-top" src="{{model.ImageUrl}}" alt="Card image cap"/>
+        <div class="card-body">
+          <h5 class="card-title">{{model.FullName}}</h5>
+          <p class="card-text">{{model.Description}}</p>
+        </div>
+    </div>
+  </moo-item-template>
 </moo-vlist>
+```
+
+Render Result
+
+```html
+
+
 ```
 
 ### Pagination
