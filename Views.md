@@ -95,11 +95,11 @@ Render Result
 ## Table View
 
 ```html
-<moo-vlist>
-    <moo-field name="Email"  />
-    <moo-field name="FirstName" />
-    <moo-field name="LastName" />
-</moo-vlist>
+<moo-vtable model="Models.Student">
+    <moo-column name="Email"  />
+    <moo-column name="FirstName" />
+    <moo-column name="LastName" />
+</moo-vtable>
 ```
 
 ### Pagination
